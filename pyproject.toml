@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "choice-linux"
+description = "A Linux port of the Windows 'choice' command with arrow-key selection."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "networkluki", email = "ghosthackerboy@gmail.com" }]
+keywords = ["choice", "cli", "linux", "windows"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+dynamic = ["version"]
+
+[project.urls]
+Homepage = "https://github.com/networkluki/choice"
+Changelog = "https://github.com/networkluki/choice/blob/main/CHANGELOG.md"
+
+[project.scripts]
+choice = "choice:main"
+
+[tool.setuptools]
+py-modules = ["choice"]
+
+[tool.setuptools.dynamic]
+version = { attr = "choice.__version__" }
