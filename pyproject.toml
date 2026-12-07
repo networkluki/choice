@@ -8,7 +8,7 @@ description = "A Linux port of the Windows 'choice' command with arrow-key selec
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "networkluki", email = "ghosthackerboy@gmail.com" }]
+authors = [{ name = "networkluki", email = "dev.networkluki@gmail.com" }]
 keywords = ["choice", "cli", "linux", "windows"]
 classifiers = [
     "Environment :: Console",
